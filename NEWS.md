@@ -1,5 +1,7 @@
 # konstats (development version)
 
+* New hex logo in the style of the other packages: the forget-me-not in
+  front of lakeshore reeds.
 * `install_course()` installs from R-universe as well as the repositories
   set in `getOption("repos")`, so it finds simling, which is not on CRAN.
   `check_setup()` suggests installing simling from R-universe.

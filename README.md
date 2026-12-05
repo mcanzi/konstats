@@ -1,4 +1,4 @@
-# konstats <img src="man/figures/logo.png" align="right" height="139" alt="konstats logo: a Bodensee forget-me-not" />
+# konstats <img src="man/figures/logo.png" align="right" height="139" alt="konstats logo, a Bodensee forget-me-not in front of lakeshore reeds" />
 
 [![R-CMD-check](https://github.com/mcanzi/konstats/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mcanzi/konstats/actions/workflows/R-CMD-check.yaml)
 
