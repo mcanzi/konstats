@@ -43,11 +43,10 @@ Call it `statistics`, for example. When you open the project, R works inside tha
 
 ### 1.3 Installing konstats
 
-`{konstats}` is on R-universe. Type this in the `Console`, once:
+`{konstats}` is on CRAN. Type this in the `Console`, once:
 
 ```{r, eval = FALSE}
-install.packages("konstats", repos = c("https://mcanzi.r-universe.dev",
-                                       "https://cloud.r-project.org"))
+install.packages("konstats")
 konstats::install_course("statistics")
 ```
 

@@ -34,5 +34,5 @@ course_repos <- function() {
   if (!"CRAN" %in% names(repos)) {
     repos <- c(repos, CRAN = "https://cloud.r-project.org")
   }
-  c(universe = "https://mcanzi.r-universe.dev", repos[repos != "https://mcanzi.r-universe.dev"])
+  repos
 }

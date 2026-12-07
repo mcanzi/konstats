@@ -6,7 +6,13 @@ konstats has the materials of two open courses in statistics for linguists, <spa
 
 ## Installation
 
-Install konstats from R-universe:
+Install konstats from CRAN:
+
+```r
+install.packages("konstats")
+```
+
+or the development version from R-universe:
 
 ```r
 install.packages("konstats", repos = c("https://mcanzi.r-universe.dev", "https://cloud.r-project.org"))
