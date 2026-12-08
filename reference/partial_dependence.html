@@ -17,7 +17,7 @@ that has a predict() method."><meta property="og:image" content="https://mcanzi.
 
     <a class="navbar-brand me-2" href="../index.html">konstats</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.2.0.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.3.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -114,7 +114,7 @@ gradient boosting machine. <em>Annals of Statistics, 29</em>(5), 1189-1232.
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">2</span>     3       20.9</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">3</span>     4       17.1</span>
 <span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="va">td</span> <span class="op">&lt;-</span> <span class="fu">simling</span><span class="fu">::</span><span class="va"><a href="https://rdrr.io/pkg/simling/man/td_deletion.html" class="external-link">td_deletion</a></span></span></span>
+<span class="r-in"><span><span class="va">td</span> <span class="op">&lt;-</span> <span class="fu">simling</span><span class="fu">::</span><span class="va"><a href="https://mcanzi.de/simling/reference/td_deletion.html" class="external-link">td_deletion</a></span></span></span>
 <span class="r-in"><span><span class="va">m</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/glm.html" class="external-link">glm</a></span><span class="op">(</span><span class="va">deleted</span> <span class="op">~</span> <span class="va">age</span> <span class="op">+</span> <span class="va">rate</span>, data <span class="op">=</span> <span class="va">td</span>, family <span class="op">=</span> <span class="va">binomial</span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="fu">partial_dependence</span><span class="op">(</span><span class="va">m</span>, <span class="va">td</span>, <span class="st">"age"</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">20</span>, <span class="fl">50</span>, <span class="fl">80</span><span class="op">)</span>, type <span class="op">=</span> <span class="st">"response"</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 3 × 2</span></span>

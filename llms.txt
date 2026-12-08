@@ -15,7 +15,14 @@ the exercise sheets are in the package, and the data sets are in
 
 ## Installation
 
-Install konstats from R-universe:
+Install konstats from CRAN:
+
+``` r
+
+install.packages("konstats")
+```
+
+or the development version from R-universe:
 
 ``` r
 

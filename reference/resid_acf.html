@@ -19,7 +19,7 @@ same with base R graphics."><meta property="og:image" content="https://mcanzi.de
 
     <a class="navbar-brand me-2" href="../index.html">konstats</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.2.0.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.3.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -102,8 +102,8 @@ dropped rows with missing values, drop them from <code>group</code> too.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">2</span>     1     1</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #BCBCBC;">3</span>     2     1</span>
 <span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="va">m</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/lm.html" class="external-link">lm</a></span><span class="op">(</span><span class="va">f2</span> <span class="op">~</span> <span class="va">time</span>, data <span class="op">=</span> <span class="fu">simling</span><span class="fu">::</span><span class="va"><a href="https://rdrr.io/pkg/simling/man/price_f2.html" class="external-link">price_f2</a></span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="fu">resid_acf</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/stats/residuals.html" class="external-link">residuals</a></span><span class="op">(</span><span class="va">m</span><span class="op">)</span>, <span class="fu">simling</span><span class="fu">::</span><span class="va"><a href="https://rdrr.io/pkg/simling/man/price_f2.html" class="external-link">price_f2</a></span><span class="op">$</span><span class="va">traj</span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="va">m</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/lm.html" class="external-link">lm</a></span><span class="op">(</span><span class="va">f2</span> <span class="op">~</span> <span class="va">time</span>, data <span class="op">=</span> <span class="fu">simling</span><span class="fu">::</span><span class="va"><a href="https://mcanzi.de/simling/reference/price_f2.html" class="external-link">price_f2</a></span><span class="op">)</span></span></span>
+<span class="r-in"><span><span class="fu">resid_acf</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/stats/residuals.html" class="external-link">residuals</a></span><span class="op">(</span><span class="va">m</span><span class="op">)</span>, <span class="fu">simling</span><span class="fu">::</span><span class="va"><a href="https://mcanzi.de/simling/reference/price_f2.html" class="external-link">price_f2</a></span><span class="op">$</span><span class="va">traj</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> <span style="color: #949494;"># A tibble: 9 × 2</span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     lag   acf</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>   <span style="color: #949494; font-style: italic;">&lt;int&gt;</span> <span style="color: #949494; font-style: italic;">&lt;dbl&gt;</span></span>

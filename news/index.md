@@ -1,18 +1,22 @@
 # Changelog
 
-## konstats (development version)
+## konstats 0.3.0
 
+- First release on CRAN. konstats needs simling 0.2.0 or later, which is
+  on CRAN, so
+  [`install_course()`](https://mcanzi.de/konstats/reference/install_course.md)
+  installs every package of a course from the repositories set in
+  `getOption("repos")`, or from CRAN if none is set.
 - New hex logo in the style of the other packages: a Bodensee
   forget-me-not.
-- [`install_course()`](https://mcanzi.de/konstats/reference/install_course.md)
-  installs from R-universe as well as the repositories set in
-  `getOption("repos")`, so it finds simling, which is not on CRAN.
-  [`check_setup()`](https://mcanzi.de/konstats/reference/check_setup.md)
-  suggests installing simling from R-universe.
 - Each Statistics exercise sheet names the chapters of Winter (2019) it
   goes with and ends with the full reference. The README and the package
   help say that the examples and data sets of the course are new and
   that the course is not endorsed by Winter or Routledge.
+- Statistics tutorial 6 uses `speech_to_song`: two tests of musical
+  aptitude that correlate and go with different parts of the
+  speech-to-song illusion. Tutorial 9 asks which conclusions need a
+  control group.
 - [`partial_dependence()`](https://mcanzi.de/konstats/reference/partial_dependence.md)
   and
   [`cv_speakers()`](https://mcanzi.de/konstats/reference/cv_speakers.md)
