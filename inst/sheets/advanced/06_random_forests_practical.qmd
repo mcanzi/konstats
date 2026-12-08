@@ -181,7 +181,7 @@ What does the mixed model tell you that the forest does not, and what does it fa
 
 ```
 
-### 4.3 The trap with a single measure
+### 4.3 A forest with f0 alone
 
 Fit a forest with `f0` as its only predictor. Compare its OOB accuracy with its accuracy on held-out speakers. What does the difference tell you?
 
