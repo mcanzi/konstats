@@ -28,7 +28,7 @@ In `perception_training`, 18 learners of a foreign language try to tell apart tw
 perception_training
 ```
 
-Today's question: does the training help?
+Today's question: do learners get more words right after the training?
 
 ---
 
@@ -106,7 +106,11 @@ Write one sentence that reports the result, with the mean gain, its confidence i
 
 ```
 
-### 3.4 Bonus: a t-test is a linear model
+### 3.4 The missing control group
+
+All 18 learners took the training, and they heard the same 40 words in both tests. Could they have improved without the training? What would the study need before we could conclude that the training caused the gain?
+
+### 3.5 Bonus: a t-test is a linear model
 
 Fit an intercept-only model of `gain` with `lm(gain ~ 1, data = training)` and look at it with `tidy()`. Compare it with 3.1.
 
@@ -114,9 +118,9 @@ Fit an intercept-only model of `gain` with `lm(gain ~ 1, data = training)` and l
 
 ```
 
-### 3.5 Bonus: simulating the null
+### 3.6 Bonus: simulating the null
 
-If training did nothing, each gain would be as likely to be positive as negative. Simulate this 5000 times: flip the sign of each gain at random, and compute the mean. How often is a simulated mean as far from 0 as the real one?
+If scores did not change between the two tests, each gain would be as likely to be positive as negative. Simulate this 5000 times: flip the sign of each gain at random, and compute the mean. How often is a simulated mean as far from 0 as the real one?
 
 ```{r}
 set.seed(9)

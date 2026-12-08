@@ -9,6 +9,9 @@
   with and ends with the full reference. The README and the package help say
   that the examples and data sets of the course are new and that the course
   is not endorsed by Winter or Routledge.
+* Statistics tutorial 6 uses `speech_to_song`: two tests of musical aptitude
+  that correlate and go with different parts of the speech-to-song illusion.
+  Tutorial 9 asks which conclusions need a control group.
 * `partial_dependence()` and `cv_speakers()` stop with a plain error when a
   prediction or a forest fails, without the purrr context around it.
   `partial_dependence()` checks that `values` has no missing values and
