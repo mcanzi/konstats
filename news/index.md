@@ -13,6 +13,8 @@
   goes with and ends with the full reference. The README and the package
   help say that the examples and data sets of the course are new and
   that the course is not endorsed by Winter or Routledge.
+- Statistics tutorial 12 cites Lisker and Abramson (1970) and Abramson
+  and Lisker (1973) for the boundaries between categories.
 - Statistics tutorial 6 uses `speech_to_song`: two tests of musical
   aptitude that correlate and go with different parts of the
   speech-to-song illusion. Tutorial 9 asks which conclusions need a
