@@ -26,7 +26,7 @@ We use the `penguins` data set from the lecture: 344 penguins, 3 species, 3 isla
 glimpse(penguins)
 ```
 
-Some values are missing (`NA`). Keep that in mind: it matters for almost everything we do today.
+Some values are missing (`NA`). Keep that in mind: missing values change almost everything we compute today.
 
 ---
 

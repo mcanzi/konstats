@@ -308,7 +308,7 @@ table(vowel_voicing$voicing)
 
 . . .
 
-The first level, `voiceless`, is the [reference level]{.hl}. It matters from lecture 7, when categories go into a model. In `{simling}`, the first level is always the baseline condition.
+The first level, `voiceless`, is the [reference level]{.hl}. From lecture 7 on, models compare the other levels with it. In `{simling}`, the first level is always the baseline condition.
 
 ### 3.9 Functions and missing values
 

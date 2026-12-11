@@ -75,7 +75,7 @@ The intercept is the log odds of a voiceless answer at a VOT of 0 ms. Turn it in
 
 ### 2.3 The category boundary
 
-The boundary between *b* and *p* is the VOT at which both answers are equally likely: a probability of 0.5, or log odds of 0. Where the intercept plus the slope times `vot` is 0, `vot` is −intercept / slope. Compute the boundary. Lisker and Abramson found it at about 25 ms for English labials.
+The boundary between *b* and *p* is the VOT at which both answers are equally likely: a probability of .5, or log odds of 0. Where the intercept plus the slope times `vot` is 0, `vot` is −intercept / slope. Compute the boundary. Lisker and Abramson (1970) found it at about 25 ms for English labials.
 
 ```{r}
 
@@ -95,7 +95,7 @@ Each listener answers many times, so fit the model again with `glmer()`, with a 
 
 ### 3.2 Two languages
 
-Fit a mixed model to all labial data, with `vot` and `language` as predictors and the same random effects. Compute the boundary of each language. Spanish listeners should put it at a shorter VOT, about 14 ms.
+Fit a mixed model to all labial data, with `vot` and `language` as predictors and the same random effects. Compute the boundary of each language. Spanish listeners should put it at a shorter VOT, about 14 ms (Abramson & Lisker, 1973).
 
 ```{r}
 
@@ -145,6 +145,10 @@ Compare your model with a model without `manipulation`, with the same random eff
 
 ## Reading
 
-This tutorial goes with chapter 12 and section 15.8 of Winter (2019).
+This tutorial goes with chapter 12 and section 15.8 of Winter (2019). The category boundaries follow Lisker and Abramson (1970) and Abramson and Lisker (1973).
+
+Abramson, A. S. & Lisker, L. (1973). Voice-timing perception in Spanish word-initial stops. *Journal of Phonetics*, 1(1), 1–8. <https://doi.org/10.1016/S0095-4470(19)31372-5>
+
+Lisker, L. & Abramson, A. S. (1970). The voicing dimension: Some experiments in comparative phonetics. In *Proceedings of the 6th International Congress of Phonetic Sciences, Prague 1967* (pp. 563–567).
 
 Winter, B. (2019). *Statistics for linguists: An introduction using R*. Routledge. <https://doi.org/10.4324/9781315165547>

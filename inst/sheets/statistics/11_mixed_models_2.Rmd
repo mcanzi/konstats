@@ -123,7 +123,7 @@ Fit `m` again with `lmerTest::lmer()` and look at `summary()`. Find the degrees 
 
 ### 3.3 Bonus: cloze as a continuous predictor
 
-The N400 depends on how predictable a word is, not only on the condition. Fit a model of `amplitude` as a function of `cloze`, with `(1 + cloze | participant) + (1 | item)`. What does the slope mean? Compare it with the true model in 1.3.
+The N400 also depends on how predictable each word is, which varies within each condition. Fit a model of `amplitude` as a function of `cloze`, with `(1 + cloze | participant) + (1 | item)`. What does the slope mean? Compare it with the true model in 1.3.
 
 ```{r}
 
