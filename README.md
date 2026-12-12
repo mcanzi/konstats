@@ -12,12 +12,6 @@ Install konstats from CRAN:
 install.packages("konstats")
 ```
 
-or the development version from R-universe:
-
-```r
-install.packages("konstats", repos = c("https://mcanzi.r-universe.dev", "https://cloud.r-project.org"))
-```
-
 Then install the packages of the course you take, once:
 
 ```r
