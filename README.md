@@ -1,4 +1,4 @@
-# konstats <img src="man/figures/logo.png" align="right" height="139" alt="konstats logo, a sifaka on a branch, with baobabs under the night sky" />
+# konstats <img src="man/figures/logo.png" align="right" height="139" alt="konstats logo, a photo of a gable covered in red autumn leaves, with a rooster weathervane" />
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/mcanzi/konstats/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mcanzi/konstats/actions/workflows/R-CMD-check.yaml)
