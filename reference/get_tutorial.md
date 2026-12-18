@@ -55,20 +55,20 @@ The paths of the sheets in `dir`, invisibly.
 dir <- tempfile()
 dir.create(dir)
 get_tutorial(4, dir, open = FALSE)
-#> ✔ Copied tutorial 4 to /tmp/RtmphpJ7jG/file1e064eb77fca/04_linear_models.Rmd.
+#> ✔ Copied tutorial 4 to /tmp/Rtmp4lZybG/file19b94b068498/04_linear_models.Rmd.
 get_tutorial("all", dir)
-#> ℹ Kept /tmp/RtmphpJ7jG/file1e064eb77fca/04_linear_models.Rmd, which is already there.
-#> ✔ Copied tutorial 1 to /tmp/RtmphpJ7jG/file1e064eb77fca/01_getting_started.Rmd.
-#> ✔ Copied tutorial 2 to /tmp/RtmphpJ7jG/file1e064eb77fca/02_data_wrangling.Rmd.
-#> ✔ Copied tutorial 3 to /tmp/RtmphpJ7jG/file1e064eb77fca/03_descriptive_statistics.Rmd.
-#> ✔ Copied tutorial 5 to /tmp/RtmphpJ7jG/file1e064eb77fca/05_transformations.Rmd.
-#> ✔ Copied tutorial 6 to /tmp/RtmphpJ7jG/file1e064eb77fca/06_multiple_regression.Rmd.
-#> ✔ Copied tutorial 7 to /tmp/RtmphpJ7jG/file1e064eb77fca/07_categorical_predictors.Rmd.
-#> ✔ Copied tutorial 8 to /tmp/RtmphpJ7jG/file1e064eb77fca/08_interactions.Rmd.
-#> ✔ Copied tutorial 9 to /tmp/RtmphpJ7jG/file1e064eb77fca/09_significance_testing.Rmd.
-#> ✔ Copied tutorial 10 to /tmp/RtmphpJ7jG/file1e064eb77fca/10_mixed_models_1.Rmd.
-#> ✔ Copied tutorial 11 to /tmp/RtmphpJ7jG/file1e064eb77fca/11_mixed_models_2.Rmd.
-#> ✔ Copied tutorial 12 to /tmp/RtmphpJ7jG/file1e064eb77fca/12_logistic_regression.Rmd.
+#> ℹ Kept /tmp/Rtmp4lZybG/file19b94b068498/04_linear_models.Rmd, which is already there.
+#> ✔ Copied tutorial 1 to /tmp/Rtmp4lZybG/file19b94b068498/01_getting_started.Rmd.
+#> ✔ Copied tutorial 2 to /tmp/Rtmp4lZybG/file19b94b068498/02_data_wrangling.Rmd.
+#> ✔ Copied tutorial 3 to /tmp/Rtmp4lZybG/file19b94b068498/03_descriptive_statistics.Rmd.
+#> ✔ Copied tutorial 5 to /tmp/Rtmp4lZybG/file19b94b068498/05_transformations.Rmd.
+#> ✔ Copied tutorial 6 to /tmp/Rtmp4lZybG/file19b94b068498/06_multiple_regression.Rmd.
+#> ✔ Copied tutorial 7 to /tmp/Rtmp4lZybG/file19b94b068498/07_categorical_predictors.Rmd.
+#> ✔ Copied tutorial 8 to /tmp/Rtmp4lZybG/file19b94b068498/08_interactions.Rmd.
+#> ✔ Copied tutorial 9 to /tmp/Rtmp4lZybG/file19b94b068498/09_significance_testing.Rmd.
+#> ✔ Copied tutorial 10 to /tmp/Rtmp4lZybG/file19b94b068498/10_mixed_models_1.Rmd.
+#> ✔ Copied tutorial 11 to /tmp/Rtmp4lZybG/file19b94b068498/11_mixed_models_2.Rmd.
+#> ✔ Copied tutorial 12 to /tmp/Rtmp4lZybG/file19b94b068498/12_logistic_regression.Rmd.
 list.files(dir)
 #>  [1] "01_getting_started.Rmd"        "02_data_wrangling.Rmd"        
 #>  [3] "03_descriptive_statistics.Rmd" "04_linear_models.Rmd"         

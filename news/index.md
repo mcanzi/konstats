@@ -7,7 +7,8 @@
   [`install_course()`](https://mcanzi.de/konstats/reference/install_course.md)
   installs every package of a course from the repositories set in
   `getOption("repos")`, or from CRAN if none is set.
-- New hex logo: a sifaka on a branch, with baobabs under the night sky.
+- New hex logo: a photo of a gable covered in red autumn leaves, with a
+  rooster weathervane.
 - The Statistics exercise sheets no longer have weekly assignments, and
   the R Markdown template for them is removed.
 - Each Statistics exercise sheet names the chapters of Winter (2019) it
