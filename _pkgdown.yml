@@ -1,0 +1,41 @@
+url: https://mcanzi.de/konstats/
+
+template:
+  bootstrap: 5
+  theme: a11y-dark
+  includes:
+    in_header: <link rel="stylesheet" href="https://mcanzi.de/css/pkgdown.css">
+
+navbar:
+  structure:
+    left: [intro, reference, news]
+    right: [search, website, github]
+  components:
+    website:
+      text: mcanzi.de
+      href: https://mcanzi.de/
+      aria-label: Massimiliano Canzi's website
+
+reference:
+- title: Getting ready
+  contents:
+  - check_setup
+  - install_course
+  - course_packages
+- title: Lectures and slides
+  contents:
+  - lectures
+  - slides
+- title: Exercise sheets
+  contents:
+  - tutorials
+  - get_tutorial
+- title: Helpers from the slides
+  contents:
+  - resid_acf
+  - partial_dependence
+  - cv_speakers
+  - theme_paper
+- title: Package
+  contents:
+  - konstats-package
