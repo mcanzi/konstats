@@ -1,0 +1,115 @@
+---
+title: "Interactions"
+subtitle: "Tutorial 8"
+author: "Dr Massimiliano Canzi"
+format:
+  html:
+    theme: darkly
+    embed-resources: true
+execute:
+  echo: true
+  message: false
+  warning: false
+---
+
+## Setup
+
+```{r}
+library(tidyverse)
+library(broom)
+library(simling)
+```
+
+## The data
+
+In `agreement_attraction`, 40 participants read sentences like *The key to the cabinet(s) was/were rusty* while an eye tracker records their eye movements. The verb is either grammatical (*was*) or ungrammatical (*were*), and the noun before it, the [attractor]{.hl}, is singular (*cabinet*) or plural (*cabinets*). `gaze_duration` is the time in ms that readers look at the verb the first time they reach it. It is `NA` when they skipped the verb.
+
+```{r}
+glimpse(agreement_attraction)
+```
+
+Today's question: does a plural attractor make an ungrammatical verb easier to read?
+
+---
+
+## 1. Two categorical predictors
+
+### 1.1 Four cell means
+
+Compute the mean `gaze_duration` in each of the four combinations of `grammaticality` and `attractor`, and save the result as `cells`. Use `na.rm = TRUE`, because skipped verbs have no gaze duration.
+
+```{r}
+
+```
+
+### 1.2 An interaction plot
+
+Plot the four means from `cells`, with `grammaticality` on the `x` axis and one colour and one line per `attractor` (`group = attractor`). Are the lines parallel?
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+### 1.3 The model
+
+Fit a linear model of `gaze_duration` with `grammaticality`, `attractor` and their interaction, and print its coefficients. What are the reference levels?
+
+```{r}
+
+```
+
+### 1.4 Rebuild the cell means
+
+Use the four coefficients to compute the predicted gaze duration in each of the four cells. Compare your numbers with `cells`.
+
+```{r}
+
+```
+
+### 1.5 In words
+
+Say in two sentences what the coefficient of `grammaticalityungrammatical` and the interaction coefficient mean.
+
+---
+
+## 2. A categorical and a continuous predictor
+
+`lexical_decision_l2` has reaction times (`rt`, in ms) of 15 L1 and 15 L2 speakers of German to 40 words, with each word's log10 frequency (`log_freq`).
+
+### 2.1 One line per group
+
+Plot `rt` against `log_freq`, with one colour and one regression line per `group`. Do frequent words help both groups equally?
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+### 2.2 Centre and fit
+
+Centre `log_freq` on its mean, in a new column `freq_c`. Fit a model of `rt` with `freq_c`, `group` and their interaction. What do the coefficients of `freq_c`, `groupL2` and the interaction mean?
+
+```{r}
+
+```
+
+### 2.3 Bonus: without centring
+
+Fit the same model with `log_freq` instead of `freq_c`. Which coefficient changes a lot, and why?
+
+```{r}
+
+```
+
+## Reading
+
+This tutorial goes with chapter 8 of Winter (2019).
+
+Winter, B. (2019). *Statistics for linguists: An introduction using R*. Routledge. <https://doi.org/10.4324/9781315165547>

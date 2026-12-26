@@ -1,0 +1,137 @@
+---
+title: "Linear mixed models"
+subtitle: "Tutorial 10"
+author: "Dr Massimiliano Canzi"
+format:
+  html:
+    theme: darkly
+    embed-resources: true
+execute:
+  echo: true
+  message: false
+  warning: false
+---
+
+## Setup
+
+```{r}
+library(tidyverse)
+library(broom)
+library(lme4)
+library(simling)
+```
+
+## The data
+
+`rt_frequency` comes from a small simulated lexical decision task: 10 participants decide for each of the same 20 words whether it is a word of their language. Half of the words are frequent and half are rare (`frequency`), and `rt` is the reaction time in ms.
+
+```{r}
+glimpse(rt_frequency)
+```
+
+Are rare words recognised more slowly?
+
+---
+
+## 1. Repeated measures
+
+### 1.1 Who saw what?
+
+Use `count()` to find out how many responses there are from each participant and for each word. Why are the 200 reaction times not 200 independent observations?
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+### 1.2 A model that ignores the participants
+
+Fit a linear model of `rt` as a function of `frequency` and save it as `m_lm`. Look at it with `tidy()`. Note the estimate and the standard error of `frequencylow`.
+
+```{r}
+
+```
+
+---
+
+## 2. A mixed model
+
+### 2.1 Varying intercepts
+
+Fit a mixed model with `lmer()`: `rt` as a function of `frequency`, with varying intercepts for participants and for words. Save it as `m`. Print the fixed effects with `fixef()`. Compare them with the coefficients of `m_lm`.
+
+```{r}
+
+```
+
+### 2.2 More uncertainty
+
+Compare the standard error of `frequencylow` in `m` (`summary(m)$coefficients`) with the one in `m_lm`. Why is it larger?
+
+```{r}
+
+```
+
+### 2.3 Bonus: varying slopes
+
+Fit the model again with varying slopes for frequency by participant: `(1 + frequency | participant)`. Look at `VarCorr()` and at `isSingular()`. What is odd about the correlation? And why can the model not have varying frequency slopes by word?
+
+```{r}
+
+```
+
+---
+
+## The N400
+
+In `n400`, 30 participants read German sentences that end in an expected or an unexpected word (*Er trinkt seinen Kaffee / Schrank*) while their EEG is recorded. `amplitude` is the mean EEG signal in microvolts (µV), 300 to 500 ms after the last word. Unexpected words make it more negative: this is the [N400]{.hl}. We use only the electrode Cz, at the top of the head.
+
+```{r}
+cz <- n400 |>
+  filter(electrode == "Cz")
+```
+
+How large is the N400 effect, and how sure can we be about it?
+
+## 3. Significance testing
+
+### 3.1 Which random effects?
+
+Each participant reads 80 items, 40 in each condition.
+
+```{r}
+m_n400 <- lmer(amplitude ~ condition + (1 + condition | participant) + (1 | item),
+               data = cz)
+```
+
+Why does the model have a varying slope for `condition` by participant? Look at the fixed effects with `fixef(m_n400)`. What do the intercept and the slope mean?
+
+```{r}
+
+```
+
+### 3.2 A likelihood ratio test
+
+Both models use `REML = FALSE` and the same random effects. Only the full model has `condition` as a fixed effect.
+
+```{r}
+m_full <- lmer(amplitude ~ condition + (1 + condition | participant) + (1 | item),
+               data = cz, REML = FALSE)
+m_null <- lmer(amplitude ~ 1 + (1 + condition | participant) + (1 | item),
+               data = cz, REML = FALSE)
+```
+
+Compare them with `anova()`. Report χ², the degrees of freedom and p.
+
+```{r}
+
+```
+
+## Reading
+
+This tutorial goes with chapters 14 and 15 of Winter (2019).
+
+Winter, B. (2019). *Statistics for linguists: An introduction using R*. Routledge. <https://doi.org/10.4324/9781315165547>

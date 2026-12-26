@@ -1,0 +1,135 @@
+---
+title: "Multiple regression"
+subtitle: "Tutorial 6"
+author: "Dr Massimiliano Canzi"
+format:
+  html:
+    theme: darkly
+    embed-resources: true
+execute:
+  echo: true
+  message: false
+  warning: false
+---
+
+## Setup
+
+```{r}
+library(tidyverse)
+library(broom)
+library(simling)
+```
+
+## The data
+
+In `speech_to_song`, 86 listeners hear six spoken sentences, each repeated eight times. For many listeners, a repeated sentence starts to sound like song: the [speech-to-song illusion]{.hl}. `cycle` is the repetition, from 1 to 8, at which a listener notices the change to song. `bat` and `mpt` are the listener's z-scores on tests of beat and melody perception. The code below makes one row per listener, with the mean `cycle` and the mean rating after the repetitions, and leaves out the five listeners who never notice the change:
+
+```{r}
+listeners <- speech_to_song |>
+  summarise(cycle = mean(cycle, na.rm = TRUE), rating = mean(rating_after),
+            .by = c(listener, bat, mpt)) |>
+  filter(!is.na(cycle))
+glimpse(listeners)
+```
+
+Today's question: which kind of musical aptitude, beat or melody perception, goes with how soon listeners notice the change to song?
+
+---
+
+## 1. Two predictors
+
+### 1.1 Two scatterplots
+
+Plot `cycle` against `bat`, and in a second plot against `mpt`. Label the axes in words. Do listeners with higher scores notice the change to song sooner or later?
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+### 1.2 Correlated predictors
+
+Compute the correlation between `bat` and `mpt`. Do listeners who do well on one test also do well on the other?
+
+```{r}
+
+```
+
+### 1.3 Two simple regressions
+
+Fit two models: `cycle` as a function of `bat`, saved as `m_b`, and `cycle` as a function of `mpt`, saved as `m_m`. Print the coefficients of each. What does each slope say?
+
+```{r}
+
+```
+
+---
+
+## 2. Fitting a multiple regression
+
+### 2.1 Multiple regression
+
+Fit one model of `cycle` with both `bat` and `mpt` as predictors and save it as `m`. Compare its slopes with the slopes from 1.3. What happened?
+
+```{r}
+
+```
+
+### 2.2 Holding the other predictor constant
+
+Complete the sentence for the slope of `bat` in `m`: "For listeners who \_\_\_, one standard deviation more on the beat test goes with \_\_\_." Why did the slope of `mpt` shrink so much?
+
+### 2.3 Predictions
+
+Predict the mean `cycle` of a listener who scores one standard deviation below average on both tests, and of a listener who scores one standard deviation above average on both.
+
+```{r}
+
+```
+
+---
+
+## 3. Model fit and collinearity
+
+### 3.1 R² and adjusted R²
+
+Use `glance()` to get `R²` and adjusted `R²` for `m_b`, `m_m` and `m`. Does the second predictor improve the model much?
+
+```{r}
+
+```
+
+### 3.2 Standard errors
+
+Use `tidy()` on `m_b` and on `m`. How does the standard error of the `bat` slope change? Why?
+
+```{r}
+
+```
+
+### 3.3 Bonus: VIF by hand
+
+The [variance inflation factor]{.hl} (VIF) of a predictor is 1 / (1 − R²), where R² comes from a model that predicts it from the other predictors. Compute the VIF of `bat` in `m`.
+
+```{r}
+
+```
+
+### 3.4 Bonus: the song-like rating
+
+After the repetitions, listeners rate how song-like each sentence sounds, from 1 (clearly speech) to 8 (clearly song); `rating` is their mean. Fit the same three models with `rating` instead of `cycle`. Which test goes with how song-like the sentences sound? Would it make sense to average `bat` and `mpt` into one musicality score?
+
+```{r}
+
+```
+
+## Reading
+
+This tutorial goes with chapter 6 of Winter (2019). The data follow Rathcke and Smit (2025).
+
+Rathcke, T. & Smit, E. A. (2025). Musical aptitude moderates ease and vividness but not frequency of the speech-to-song illusion. *Scientific Reports*, 15, 33315. <https://doi.org/10.1038/s41598-025-18612-8>
+
+Winter, B. (2019). *Statistics for linguists: An introduction using R*. Routledge. <https://doi.org/10.4324/9781315165547>
